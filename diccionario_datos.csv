@@ -10,7 +10,7 @@ discharge_disposition_id,nominal,26,"Código del destino del paciente al alta (c
 admission_source_id,nominal,17,"Código del origen del paciente al ingresar (urgencias, derivación médica, otro hospital, etc.).",entero,17 categorías,predictora
 time_in_hospital,discreta,14,Días de hospitalización en este ingreso (de 1 a 14).,entero,días (rango 1 a 14),predictora
 payer_code,nominal,17,Código del tipo de seguro o entidad que paga la atención.,texto,17 categorías,predictora
-medical_specialty,nominal,72,Especialidad médica del profesional que admitió al paciente.,texto,72 categorías,predictora
+medical_specialty,categórica (nominal u ordinal: revisar),72,Especialidad médica del profesional que admitió al paciente.,texto,72 categorías,predictora
 num_lab_procedures,discreta,118,Número de pruebas de laboratorio realizadas durante el ingreso.,entero,pruebas (conteo) (rango 1 a 132),predictora
 num_procedures,discreta,7,Número de procedimientos (distintos de laboratorio) realizados durante el ingreso.,entero,procedimientos (conteo) (rango 0 a 6),predictora
 num_medications,discreta,75,Número de medicamentos distintos administrados durante el ingreso.,entero,medicamentos (conteo) (rango 1 a 81),predictora
